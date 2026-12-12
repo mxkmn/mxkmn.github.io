@@ -4,15 +4,37 @@
 		"cards": [
 			{
 				"title": "Чем занимаюсь помимо chronus?",
-				"text": "В данный момент увлечён прокачкой собственного стиля, фотографией, пишу текста, катаюсь на велике и не только, люблю людей и всякоразное искусство.\n\nАктивен только в Telegram, веду два канала: фотографии из жизни и блог с лонгридами.\n\nА по профессии я мобильный разработчик.",
+				"text": "В данный момент увлечён прокачкой собственного стиля, фотографией, пишу текста, спортивничаю, люблю людей и всякоразное искусство.\n\nАктивен только в Telegram, веду два канала: фотографии из жизни и блог с лонгридами.\n\nА по профессии я мобильный разработчик.",
 				"buttons": [
 					{
 						"text": "Фоточки: события вокруг, прикольные люди, мои крейзи-образы",
-						"url": "https://t.me/mxkmn_photodump"
+						"url": "https://t.me/mxkmn_photodump/2"
 					},
 					{
-						"text": "Мыслишки: о жизни и (немного) об айтишке",
+						"text": "Мыслишки: о жизни и (совсем немного) об айтишке",
 						"url": "https://t.me/mxkmn_inc/148"
+					}
+				]
+			},
+			{
+				"title": "Главные лонгриды",
+				"text": "Если хочешь познакомиться со мной, начни с этих постов:",
+				"buttons": [
+					{
+						"text": "Тебе нужно больше интересов: как найти свои и когда от них избавляться?",
+						"url": "https://t.me/mxkmn_inc/165"
+					},
+					{
+						"text": "Вся твоя деятельность станет творческой",
+						"url": "https://t.me/mxkmn_inc/168"
+					},
+					{
+						"text": "Что мне помогает быть продуктивным — 9,5 возможностей, к которым шёл годами",
+						"url": "https://t.me/mxkmn_inc/166"
+					},
+					{
+						"text": "Риск — то, что нас отличает",
+						"url": "https://t.me/mxkmn_inc/149"
 					}
 				]
 			},
@@ -41,11 +63,33 @@
 				"buttons": [
 					{
 						"text": "Photos by me and with me",
-						"url": "https://t.me/mxkmn_photodump"
+						"url": "https://t.me/mxkmn_photodump/2"
 					},
 					{
 						"text": "My blog (RU only) about life and (a little bit) about IT",
 						"url": "https://t.me/mxkmn_inc/148"
+					}
+				]
+			},
+			{
+				"title": "Highlighted longreads",
+				"text": "If you want to know more about me, start with these posts (RU only):",
+				"buttons": [
+					{
+						"text": "You need more hobbies: how to find the perfect ones and when to let them go?",
+						"url": "https://t.me/mxkmn_inc/165"
+					},
+					{
+						"text": "Everything you do will become creative",
+						"url": "https://t.me/mxkmn_inc/168"
+					},
+					{
+						"text": "Things that help me stay productive — 9.5 strategies I’ve been putting together over the years",
+						"url": "https://t.me/mxkmn_inc/166"
+					},
+					{
+						"text": "Risk is what sets us apart",
+						"url": "https://t.me/mxkmn_inc/149"
 					}
 				]
 			},
